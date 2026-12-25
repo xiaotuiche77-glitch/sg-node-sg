@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: sg-relay
+    runtime: docker
+    region: singapore
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: UUID
+        sync: false
+      - key: WSPATH
+        sync: false
